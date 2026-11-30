@@ -7,7 +7,7 @@ To develop a Django application to store and retrieve data from a Car Inventory 
 ## ENTITY RELATIONSHIP DIAGRAM
 
 
-
+as
 ## DESIGN STEPS
 
 ### STEP 1:
